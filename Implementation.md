@@ -1,7 +1,7 @@
 ## Implementation
 
 How difficult is the implementation?\
-Getting started is realy easy. It is just one line for the basic EMMI implementation. Let's have a look.
+Getting started is really easy. It is just one line for the basic EMMI implementation. Let's have a look.
 
 ### Basic Implementation
 The basic implementation is pretty easy and self explaining:
